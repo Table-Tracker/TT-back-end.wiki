@@ -2,9 +2,9 @@
 
 
 
-1. Kolodiy Sviatoslav
-2. Syslynets Oleksandr
-3. Shymkiv Maxym
+1. Kolodiy Sviatoslav - Frontend developer
+2. Syslynets Oleksandr - Frontend developer
+3. Shymkiv Maxym - Backend developer
 
 
 ## Devops Team:
