@@ -1,6 +1,8 @@
-## **Project Title:** “Table Tracker” - Restaurant Table Booking Application.
+## **Project Title:** 
+“Table Tracker” - Restaurant Table Booking Application.
 
-## **Project Purpose:** The purpose of this project is to create a web application that allows customers to easily book tables at any restaurant, improving customer experience and increasing table turnover.
+## **Project Purpose:** 
+The purpose of this project is to create a web application that allows customers to easily book tables at any restaurant, improving customer experience and increasing table turnover.
 
 ### **Project Objectives:** 
 
