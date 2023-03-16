@@ -1,6 +1,3 @@
-# Team composition
-
-
 ## Developers Team:
 
 
