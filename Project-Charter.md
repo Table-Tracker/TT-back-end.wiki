@@ -1,8 +1,8 @@
-### **Project Title:** “Table Tracker” - Restaurant Table Booking Application.
+## **Project Title:** “Table Tracker” - Restaurant Table Booking Application.
 
-### **Project Purpose:** The purpose of this project is to create a web application that allows customers to easily book tables at any restaurant, improving customer experience and increasing table turnover.
+## **Project Purpose:** The purpose of this project is to create a web application that allows customers to easily book tables at any restaurant, improving customer experience and increasing table turnover.
 
-**Project Objectives:** 
+### **Project Objectives:** 
 
 
 
@@ -11,7 +11,7 @@
 3. Ensure high usability and user satisfaction through user testing and feedback
 4. Launch the application within six months
 
-**Stakeholders:**
+### **Stakeholders:**
 
 
 
@@ -19,13 +19,13 @@
 * Restaurant staff who will manage the reservations and seating arrangements
 * The restaurant owner who will benefit from increased table turnover and customer satisfaction
 
-**Scope:**
+### **Scope:**
 
 <span style="text-decoration:underline;">Included</span>: Design and development of the web application, user testing and feedback, and launch of the application
 
 <span style="text-decoration:underline;">Not included</span>: integration with third-party reservation systems, or marketing and promotion of the application
 
-**Timeline:** 
+### **Timeline:** 
 
 
 
@@ -33,7 +33,7 @@
 * <span style="text-decoration:underline;">Months 2-3</span>: Application design and development
 * <span style="text-decoration:underline;">Months 4</span>: User testing and feedback, application launch
 
-**Budget:** 
+### **Budget:** 
 
 
 
@@ -42,7 +42,7 @@
 * Other costs (e.g. licensing fees, hardware): $5,000
 * Total project budget: $65,000
 
-**Risks:**
+### **Risks:**
 
 <span style="text-decoration:underline;">Risk</span>: The development team may encounter technical challenges that delay the project timeline.
 
