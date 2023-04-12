@@ -2,12 +2,12 @@
 
 ## TC_001: Main functionality checking
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = Secret123$
 
-## Steps
+### Steps
 
 | Step | Step Details                                                 |                                        Expected Results                                        | Actual Results | Results |
 |------|--------------------------------------------------------------|:----------------------------------------------------------------------------------------------:|:--------------:|:-------:|
@@ -27,12 +27,12 @@ Password = Secret123$
 
 ## TC_LOGIN_001: Login with a valid username and a valid password
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = Secret123$
 
-## Steps
+### Steps
 
 | Step | Step Details                  |                  Expected Results                 | Actual Results | Results |
 |------|-------------------------------|:-------------------------------------------------:|:--------------:|:-------:|
@@ -43,12 +43,12 @@ Password = Secret123$
 
 ## TC_LOGIN_002: Login with a valid username and an invalid password
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = Secret123
 
-## Steps
+### Steps
 
 | Step | Step Details                  |                                              Expected Results                                              | Actual Results | Results |
 |------|-------------------------------|:----------------------------------------------------------------------------------------------------------:|:--------------:|:-------:|
@@ -60,12 +60,12 @@ Password = Secret123
 
 ## TC_LOGIN_003: Login with a valid username and a blank password
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = ''
 
-## Steps
+### Steps
 
 | Step | Step Details                     |                                 Expected Results                                | Actual Results | Results |
 |------|----------------------------------|:-------------------------------------------------------------------------------:|:--------------:|:-------:|
@@ -78,7 +78,7 @@ Password = ''
 
 ## TC_LOGIN_004: Redirect to the Sign Up page
 
-## Steps
+### Steps
 
 | Step | Step Details                  |              Expected Results              |                                                          Actual Results                                                         | Results |
 |------|-------------------------------|:------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------:|:-------:|
@@ -89,7 +89,7 @@ Password = ''
 
 ## TC_LOGIN_005: Redirect to the Forgot Password page
 
-## Steps
+### Steps
 
 | Step | Step Details                  |                  Expected Results                  | Actual Results | Results |
 |------|-------------------------------|:--------------------------------------------------:|:--------------:|:-------:|
@@ -102,7 +102,7 @@ Password = ''
 
 ## TC_SIGNUP_001: Sign up with an invalid password
 
-## Test Data
+### Test Data
 
 Name = Test\
 Surname = Test\
@@ -110,7 +110,7 @@ Email = name@service.domain\
 Password = Secret\
 Confirm password = Secret
 
-## Steps
+### Steps
 
 | Step | Step Details                                              |                                                           Expected Results                                                          |                                                              Actual Results                                                              | Results |
 |------|-----------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------:|:-------:|
@@ -122,7 +122,7 @@ Confirm password = Secret
 
 ## TC_SIGNUP_002: Sign up with an existing email
 
-## Test Data
+### Test Data
 
 Name = Test\
 Surname = Test\
@@ -130,7 +130,7 @@ Email = MehBruh11@service.domain\
 Password = Secret123$\
 Confirm password = Secret123$
 
-## Steps
+### Steps
 
 | Step | Step Details                                              |                                             Expected Results                                            |                                                Actual Results                                               | Results |
 |------|-----------------------------------------------------------|:-------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------:|:-------:|
@@ -142,12 +142,12 @@ Confirm password = Secret123$
 
 ## TC_SIGNUP_003: Sign up with a mismatched password and a password confirmation
 
-## Test Data
+### Test Data
 
 Password = Secret123$\
 Confirm password = Secret123
 
-## Steps
+### Steps
 
 | Step | Step Details                                              |                                            Expected Results                                           |     Actual Results    | Results |
 |------|-----------------------------------------------------------|:-----------------------------------------------------------------------------------------------------:|:---------------------:|:-------:|
@@ -159,7 +159,7 @@ Confirm password = Secret123
 
 ## TC_SIGNUP_004: Sign up without Name and Surname
 
-## Steps
+### Steps
 
 | Step | Step Details                               |                                              Expected Results                                             |     Actual Results    | Results |
 |------|--------------------------------------------|:---------------------------------------------------------------------------------------------------------:|:---------------------:|:-------:|
@@ -173,11 +173,11 @@ Confirm password = Secret123
 
 ## TC_FP_001: Send recovery link to the unregistered email
 
-## Test Data
+### Test Data
 
 Email = name1@service.domain
 
-## Steps
+### Steps
 
 | Step | Step Details                 |                                Expected Results                               | Actual Results | Results |
 |------|------------------------------|:-----------------------------------------------------------------------------:|:--------------:|:-------:|
@@ -190,11 +190,11 @@ Email = name1@service.domain
 
 ## TC_FP_002: Send recovery link to the registered email
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain
 
-## Steps
+### Steps
 
 | Step | Step Details                 |               Expected Results               |                                          Actual Results                                          | Results |
 |------|------------------------------|:--------------------------------------------:|:------------------------------------------------------------------------------------------------:|:-------:|
@@ -209,13 +209,13 @@ Email = MehBruh11@service.domain
 
 ## TC_PROFILE_001: Edit profile with the valide date of birth
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = Secret123$\
 Date = 3/3/2000
 
-## Steps
+### Steps
 
 | Step | Step Details                       |                  Expected Results                 | Actual Results | Results |
 |------|------------------------------------|:-------------------------------------------------:|:--------------:|:-------:|
@@ -231,13 +231,13 @@ Date = 3/3/2000
 
 ## TC_PROFILE_002: Edit profile with the invalide date of birth
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = Secret123$\
 Date = 3/3/2024
 
-## Steps
+### Steps
 
 | Step | Step Details                       |                              Expected Results                             |       Actual Results       | Results |
 |------|------------------------------------|:-------------------------------------------------------------------------:|:--------------------------:|:-------:|
@@ -253,13 +253,13 @@ Date = 3/3/2024
 
 ## TC_PROFILE_003: Edit profile with the correct location
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = Secret123$\
 Location = Lviv
 
-## Steps
+### Steps
 
 | Step | Step Details                       |                  Expected Results                 | Actual Results | Results |
 |------|------------------------------------|:-------------------------------------------------:|:--------------:|:-------:|
@@ -275,13 +275,13 @@ Location = Lviv
 
 ## TC_PROFILE_004: Edit profile with the incorrect location
 
-## Test Data
+### Test Data
 
 Email = MehBruh11@service.domain\
 Password = Secret123$\
 Location = 123
 
-## Steps
+### Steps
 
 | Step | Step Details                       |                                   Expected Results                                  |         Actual Results         | Results |
 |------|------------------------------------|:-----------------------------------------------------------------------------------:|:------------------------------:|:-------:|
@@ -299,11 +299,11 @@ Location = 123
 
 ## TC_SEARCH_001: Search for the desired restaurant
 
-## Test Data
+### Test Data
 
 Restaurant Name = Teddy
 
-## Steps
+### Steps
 
 | Step | Step Details                                  |                                 Expected Results                                 | Actual Results | Results |
 |------|-----------------------------------------------|:--------------------------------------------------------------------------------:|:--------------:|:-------:|
@@ -316,12 +316,12 @@ Restaurant Name = Teddy
 
 ## TC_FILTERS_001: Select restaurants by cuisine
 
-## Test Data
+### Test Data
 
 Cuisines = International\
 Cuisines = Polish
 
-## Steps
+### Steps
 
 | Step | Step Details                        |                      Expected Results                      | Actual Results | Results |
 |------|-------------------------------------|:----------------------------------------------------------:|:--------------:|:-------:|
@@ -333,12 +333,12 @@ Cuisines = Polish
 
 ## TC_FILTERS_002: Select restaurants by review rating
 
-## Test Data
+### Test Data
 
 Min = 5\
 Max= 5 
 
-## Steps
+### Steps
 
 | Step | Step Details                                              |                      Expected Results                      | Actual Results | Results |
 |------|-----------------------------------------------------------|:----------------------------------------------------------:|:--------------:|:-------:|
@@ -350,12 +350,12 @@ Max= 5
 
 ## TC_FILTERS_003: Select restaurants by cuisine
 
-## Test Data
+### Test Data
 
 Cuisines = International\
 Cuisines = Polish
 
-## Steps
+### Steps
 
 | Step | Step Details                        |                      Expected Results                      | Actual Results | Results |
 |------|-------------------------------------|:----------------------------------------------------------:|:--------------:|:-------:|
